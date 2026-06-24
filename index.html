@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CRM AEXP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="logo">A</div><div><strong>AEXP CRM</strong><span>Business Games</span></div></div>
+    <nav>
+      <button class="nav active" data-page="dashboard">Dashboard</button>
+      <button class="nav" data-page="pipeline">Pipeline</button>
+      <button class="nav" data-page="crm">CRM</button>
+      <button class="nav" data-page="agenda">Agenda</button>
+      <button class="nav" data-page="propostas">Propostas</button>
+      <button class="nav" data-page="relatorios">Relatórios</button>
+      <button class="nav" data-page="config">Configurações</button>
+    </nav>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><h1 id="pageTitle">Dashboard</h1><p id="pageSubtitle">Visão executiva comercial da AEXP.</p></div>
+      <div class="actions">
+        <input id="globalSearch" placeholder="Buscar lead, empresa, status...">
+        <button id="themeToggle" class="btn secondary">Dark Mode</button>
+        <button id="resetData" class="btn danger">Restaurar base</button>
+        <button id="newLeadBtn" class="btn primary">+ Novo Lead</button>
+      </div>
+    </header>
+    <section id="notifications" class="notifications"></section>
+    <section id="app"></section>
+  </main>
+
+  <div class="modal" id="leadModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="modalTitle">Novo Lead</h2><button class="icon" id="closeModal">×</button></div>
+      <form id="leadForm" class="grid-form">
+        <input type="hidden" id="leadId">
+        <label>Empresa/Lead<input id="empresa" required></label>
+        <label>Contato<input id="contato"></label>
+        <label>Cargo<input id="cargo"></label>
+        <label>Telefone/WhatsApp<input id="telefone"></label>
+        <label>Email<input id="email" type="email"></label>
+        <label>LinkedIn<input id="linkedin"></label>
+        <label>Cidade<input id="cidade"></label>
+        <label>Estado<input id="estado"></label>
+        <label>Segmento<input id="segmento"></label>
+        <label>Nº Funcionários<input id="funcionarios" type="number"></label>
+        <label>Origem<input id="origem"></label>
+        <label>Responsável<input id="responsavel"></label>
+        <label>Valor estimado<input id="valor" type="number"></label>
+        <label>Etapa<select id="etapa"></select></label>
+        <label>Próxima ação<input id="proximaAcao"></label>
+        <label>Próximo follow-up<input id="proximoFollowup" type="date"></label>
+        <label>Prioridade<select id="prioridade"><option>Alta</option><option>Média</option><option>Baixa</option></select></label>
+        <label class="span2">Observações<textarea id="observacoes"></textarea></label>
+        <div class="span2 modal-actions"><button type="button" class="btn secondary" id="cancelForm">Cancelar</button><button class="btn primary">Salvar</button></div>
+      </form>
+    </div>
+  </div>
+<script src="js/app.js"></script>
+</body></html>
